@@ -17,7 +17,7 @@
 # base digest.
 FROM debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
 
-ARG TOR_VERSION=0.4.9.17-1~d13.trixie+1
+ARG TOR_VERSION=0.4.9.18-1~d13.trixie+1
 # Tor Project archive signing key (https://support.torproject.org/apt/tor-deb-repo/).
 # The downloaded key is trusted only if its fingerprint matches this.
 ARG TOR_KEY_FPR=A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
