@@ -15,7 +15,7 @@
 # so a stale pin fails the build loudly instead of silently installing
 # something else; the Bump Tor workflow moves TOR_VERSION, Dependabot the
 # base digest.
-FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 ARG TOR_VERSION=0.4.9.18-1~d13.trixie+1
 # Tor Project archive signing key (https://support.torproject.org/apt/tor-deb-repo/).
